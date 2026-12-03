@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Turjjo Paul</title>
+  <meta name="description" content="Turjjo Paul, CSE undergrad at BUET. Builds Aula Dining, Split the Bill, Audio Craft and more." />
+  <link rel="canonical" href="https://tj-paul.github.io/TJ-Paul/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tj-paul.github.io/TJ-Paul/" />
+  <meta property="og:title" content="Turjjo Paul | Portfolio" />
+  <meta property="og:description" content="CSE @ BUET. Web, Android, DSP and database projects." />
+  <meta property="og:image" content="https://github.com/TJ-Paul.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Turjjo Paul | Portfolio" />
+  <meta name="twitter:description" content="CSE @ BUET. Live apps, Android, DSP and databases." />
+  <meta name="twitter:image" content="https://github.com/TJ-Paul.png" />
+  <meta name="theme-color" content="#E8EDF1" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%23F5CB2E'/><text x='32' y='44' font-family='sans-serif' font-weight='800' font-size='30' text-anchor='middle' fill='%231B2541'>TJ</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a href="#main" class="mark" aria-label="Turjjo Paul, home">TJ</a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#courses">Courses</a>
+    <a href="#toolbox">Toolbox</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Turjjo Paul</h1>
+      <p class="lede">I study Computer Science &amp; Engineering at BUET and build software meant for real use. My dining system serves <mark>367 students</mark> in Ahsanullah Hall North every day.</p>
+      <p class="hero-links">
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn ghost" href="https://github.com/TJ-Paul">GitHub</a>
+      </p>
+    </div>
+
+    <figure class="demo" aria-labelledby="demo-cap">
+      <div class="demo-head">
+        <span>Lunch, batch 3</span>
+        <span class="live">open</span>
+      </div>
+      <p class="seats"><output id="seatCount">47</output><span>/ 50 seats</span></p>
+      <div class="bar" aria-hidden="true"><i id="seatBar"></i></div>
+      <button id="bookBtn" type="button" class="book">Book my seat</button>
+      <p id="demoLog" class="log" aria-live="polite">Tap it as fast as you can.</p>
+      <figcaption id="demo-cap" class="note">This is how Aula Dining books seats. Every tap carries the same idempotency key, so retries and double taps never take a second seat.</figcaption>
+    </figure>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <div class="about-body">
+      <p>Friends call me TJ. I like software that keeps working when people actually use it. In Aula Dining, the rules live in Postgres, so a double tap or a flaky network can't oversell a seat.</p>
+      <p>Before that I wrote a Snake game in C, a client-server task manager in JavaFX, and Audio Craft, a signal processing toolkit for CSE 220.</p>
+      <p>Outside class I'm an executive member of <strong>IEEE CS BUET SBC</strong>, and I solve CTFs with the <strong>BUET Cyber Security Club</strong>.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Studying</dt><dd>Level 2, Term 2</dd></div>
+      <div><dt>Public repos</dt><dd>15+</dd></div>
+      <div><dt>Live users</dt><dd>367</dd></div>
+    </dl>
+  </section>
+
+  <section id="work">
+    <h2>Work</h2>
+
+    <article class="feature">
+      <header>
+        <p class="kind">Personal product, in production</p>
+        <h3>Aula Dining</h3>
+        <p class="sum">Meal scheduling, batched seat booking, coupon attendance and a live workflow for mess staff at Ahsanullah Hall North, BUET.</p>
+      </header>
+      <ul class="points">
+        <li><b>Rules in the database.</b> Constraints, triggers and SQL functions enforce every rule across 59 versioned migrations. Clients never write tables directly.</li>
+        <li><b>Safe under load.</b> Ordered row locks and idempotency keys mean booking never oversells.</li>
+        <li><b>Three roles.</b> Student, mess manager and super admin, and every function checks the caller's role.</li>
+        <li><b>Tested.</b> 18 integration test files run on real Postgres in WASM (PGlite), and the live deployment passed a load test.</li>
+      </ul>
+      <p class="stack">Next.js, TypeScript, Supabase, PostgreSQL, pg_cron, Web Push, Vitest</p>
+      <p class="links">
+        <a href="https://aula-dining.vercel.app">Open the live app</a>
+        <a href="https://tj-paul.github.io/Aula-north-dining-management/login/">Try the demo</a>
+        <a href="https://youtu.be/mUQwqQ7NuBc">Watch the load test</a>
+        <a href="https://youtu.be/GrcmT7QEw7k">Bloopers</a>
+      </p>
+    </article>
+
+    <article class="feature split">
+      <header>
+        <p class="kind">Personal product, Android</p>
+        <h3>Split the Bill</h3>
+        <p class="sum">For real group outings, where restaurant items carry VAT or a service charge but rickshaws and tickets are flat costs.</p>
+      </header>
+      <table class="receipt" aria-label="Example split">
+        <tr><td>Kacchi ×2</td><td>A, B</td><td>640</td></tr>
+        <tr><td>Borhani</td><td>C</td><td>120</td></tr>
+        <tr class="scaled"><td>VAT + service 15%</td><td>scaled</td><td>114</td></tr>
+        <tr><td>Rickshaw</td><td>all</td><td>90</td></tr>
+        <tr><td>Tickets</td><td>A, C</td><td>200</td></tr>
+        <tr class="total"><td>A owes</td><td></td><td>498</td></tr>
+      </table>
+      <p class="stack">Kotlin, Jetpack Compose</p>
+    </article>
+
+    <h3 class="sub">Coursework and engineering builds</h3>
+    <ol class="list">
+      <li>
+        <div><h4>Audio Craft</h4><p class="course">CSE 220, Signals and Systems</p></div>
+        <p>FFT spectrum, spectrograms, Butterworth filtering, noise reduction, vocal separation with Demucs and lyric transcription with Whisper. The Android build, Signal Lab, runs the models on the phone, offline.</p>
+        <p class="links"><a href="https://github.com/TJ-Paul/CSE220-Signal-Project">Web toolkit</a><a href="https://github.com/TJ-Paul/Signal_Lab">Android app</a></p>
+      </li>
+      <li>
+        <div><h4>IMDb Clone</h4><p class="course">CSE 216, Database</p></div>
+        <p>A full-stack movie database on the PERN stack, on a normalised schema with complex queries.</p>
+        <p class="links soon">Repo coming soon</p>
+      </li>
+      <li>
+        <div><h4>LoadLab</h4><p class="course">CSE 214, Software Engineering</p></div>
+        <p>A load-testing and benchmarking workflow built and run with Apache JMeter.</p>
+        <p class="links soon">Repo coming soon</p>
+      </li>
+      <li>
+        <div><h4>OrganizeMe</h4><p class="course">CSE 108, OOP</p></div>
+        <p>A multi-threaded client-server desktop app for tasks and teams, with real-time messaging and a Pomodoro timer.</p>
+        <p class="links"><a href="https://github.com/TJ-Paul/OrganizeMe-JavaFX-v2-L1T2">Code</a></p>
+      </li>
+      <li>
+        <div><h4>Snake Game</h4><p class="course">CSE 102, Structured Programming</p></div>
+        <p>The arcade classic, written from scratch in C with iGraphics: menu, settings and gameplay.</p>
+        <p class="links"><a href="https://github.com/TJ-Paul/SnakeGame-iGraphics-L1T1">Code</a></p>
+      </li>
+      <li>
+        <div><h4>Tessellate</h4><p class="course">Side project, JavaFX</p></div>
+        <p>The dot-and-triangle game from school notebooks: connect dots without crossing lines and claim triangles.</p>
+        <p class="links"><a href="https://github.com/TJ-Paul/Tessellate-JavaFX">Code</a></p>
+      </li>
+      <li>
+        <div><h4>SpaceManager</h4><p class="course">Desktop app, JavaFX</p></div>
+        <p>Packs 2D shapes into a given space. Shipped as an executable JAR.</p>
+        <p class="links soon">Repo coming soon</p>
+      </li>
+    </ol>
+
+    <h3 class="sub">Made for fun</h3>
+    <ul class="fun">
+      <li><a href="https://tj-paul.github.io/Mobius-Transformation-visualization/">Möbius visualizer</a> Drag points, watch w = (az+b)/(cz+d)</li>
+      <li><a href="https://tj-paul.github.io/wedding-invitation-parallax/">Wedding invitation</a> A scroll-driven invite</li>
+      <li><a href="https://github.com/TJ-Paul/Parallax-Effect">Parallax effect</a> Scroll-depth experiments</li>
+      <li><a href="https://github.com/TJ-Paul/flip-clock">Flip clock</a> My first GitHub Pages site</li>
+      <li><a href="https://tj-paul.github.io/calculator/">Calculator</a> An embeddable widget</li>
+      <li><a href="https://github.com/TJ-Paul/python-notes">Python notes</a> Learning notebooks</li>
+    </ul>
+  </section>
+
+  <section id="courses">
+    <h2>Courses</h2>
+    <p class="intro">B.Sc. in CSE at BUET, term by term. I publish notes for some courses.</p>
+    <ol class="terms">
+      <li class="now">
+        <h3>Level 2, Term 2 <span>now</span></h3>
+        <ul>
+          <li>CSE 209/210 Computer Architecture</li>
+          <li>CSE 211 Theory of Computation</li>
+          <li>CSE 213 Software Engineering, <a href="https://tj-paul.github.io/CSE213-SWE-TF/">my notes</a></li>
+          <li>CSE 214 Software Engineering sessional, LoadLab</li>
+          <li>CSE 219/220 Signals and Systems, Audio Craft</li>
+          <li>MATH 243 Probability and Statistics, <a href="https://tj-paul.github.io/MATH243-TF/">my notes</a></li>
+        </ul>
+      </li>
+      <li>
+        <h3>Level 2, Term 1</h3>
+        <ul>
+          <li>CSE 205/206 Digital Logic Design</li>
+          <li>CSE 207/208 Data Structures and Algorithms II</li>
+          <li>CSE 215/216 Database, IMDb Clone</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Level 1, Term 2</h3>
+        <ul>
+          <li>CSE 105/106 Data Structures and Algorithms I</li>
+          <li>CSE 107/108 Object Oriented Programming, OrganizeMe</li>
+          <li>MATH 143 Linear Algebra</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Level 1, Term 1</h3>
+        <ul>
+          <li>CSE 101/102 Structured Programming in C, Snake Game</li>
+          <li>CSE 103 Discrete Mathematics</li>
+          <li>MATH 141 Calculus I</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="toolbox">
+    <h2>Toolbox</h2>
+    <dl class="tools">
+      <div><dt>Languages</dt><dd>C, C++, Java, Kotlin, Python, JavaScript, TypeScript, SQL, MIPS assembly</dd></div>
+      <div><dt>Frontend and mobile</dt><dd>Next.js, React, HTML, CSS, Jetpack Compose, JavaFX</dd></div>
+      <div><dt>Backend and data</dt><dd>Node.js, Express, PostgreSQL, Supabase, Neon, MySQL, Oracle SQL</dd></div>
+      <div><dt>Analysis</dt><dd>NumPy, Pandas, Matplotlib, Jupyter</dd></div>
+      <div><dt>Tools</dt><dd>Git, Vercel, JMeter, Logisim Evolution, LaTeX/TikZ, Android Studio, IntelliJ, VS Code</dd></div>
+      <div><dt>Video and photo</dt><dd>DaVinci Resolve, Lightroom</dd></div>
+      <div><dt>What I enjoy</dt><dd>Database-centric design, concurrency control, idempotency, state machines, signal processing, computer architecture</dd></div>
+    </dl>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Let's build something that holds up.</h2>
+    <p>Have a product idea, a system that needs to survive load, or a video project? Write to me.</p>
+    <p><a class="email" href="mailto:tjpaul770@gmail.com">tjpaul770@gmail.com</a></p>
+    <ul class="socials">
+      <li><a href="https://github.com/TJ-Paul">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/turjjo-paul">LinkedIn</a></li>
+      <li><a href="https://www.youtube.com/@turjjopaul1190">YouTube</a></li>
+      <li><a href="https://instagram.com/turjjo_paul">Instagram</a></li>
+      <li><a href="https://fb.com/turjjo.paul">Facebook</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>© 2026 Turjjo Paul. Hand-written HTML on GitHub Pages.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
