@@ -261,3 +261,4 @@ main,.site-header,.site-footer{position:relative;z-index:1}
   .project{transform:none!important}
 }
 .stop.next.reached .node{background:var(--bg);border-color:var(--accent);box-shadow:none}
+.project .body{padding:1.6rem 1.5rem 1.6rem}
