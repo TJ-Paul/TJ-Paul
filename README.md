@@ -46,7 +46,7 @@ Splits group outing costs, handling VAT and service charges separately from flat
 
 | Project | Course | What it is |
 |:--|:--|:--|
-| 🎧 **[Audio Craft](https://github.com/TJ-Paul/Signal_Lab)** | CSE 220 | Audio analysis, web + offline Android app |
+| 🎧 **Audio Craft** · [web](https://github.com/TJ-Paul/CSE220-Signal-Project) · [android](https://github.com/TJ-Paul/Signal_Lab) | CSE 220 | Audio analysis, web + offline Android app |
 | 🎬 **IMDb Clone** | CSE 216 | Movie database web app |
 | 📈 **LoadLab** | CSE 214 | Load-testing workflow |
 | ✅ **[OrganizeMe](https://github.com/TJ-Paul/OrganizeMe-JavaFX-v2-L1T2)** | CSE 108 | Client-server task manager |
