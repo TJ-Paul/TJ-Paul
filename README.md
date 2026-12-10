@@ -44,16 +44,15 @@ Splits group outing costs, handling VAT and service charges separately from flat
 <!-- ═══════════════════════ ACADEMIC ═══════════════════════ -->
 <h2>🎓 Other Projects</h2>
 
-| Project | Course | What it is | Tech |
-|:--|:--|:--|:--|
-| 🎧 **[Audio Craft](https://github.com/TJ-Paul/Signal_Lab)** | CSE 220 | Audio analysis, web + offline Android app | `Python` `Kotlin` `ONNX` |
-| 🎬 **IMDb Clone** | CSE 216 | Movie database web app | `PostgreSQL` `Express` `React` `Node` |
-| 📈 **LoadLab** | CSE 214 | Load-testing workflow | `Apache JMeter` |
-| ✅ **[OrganizeMe](https://github.com/TJ-Paul/OrganizeMe-JavaFX-v2-L1T2)** | CSE 108 | Client-server task manager | `Java` `JavaFX` `Sockets` |
-| 🐍 **[Snake Game](https://github.com/TJ-Paul/SnakeGame-iGraphics-L1T1)** | CSE 102 | Arcade game in C | `C` `iGraphics` |
-| 🔺 **[Tessellate](https://github.com/TJ-Paul/Tessellate-JavaFX)** | side project | Dot-and-triangle game | `Java` `JavaFX` |
+| Project | Course | What it is |
+|:--|:--|:--|
+| 🎧 **[Audio Craft](https://github.com/TJ-Paul/Signal_Lab)** | CSE 220 | Audio analysis, web + offline Android app |
+| 🎬 **IMDb Clone** | CSE 216 | Movie database web app |
+| 📈 **LoadLab** | CSE 214 | Load-testing workflow |
+| ✅ **[OrganizeMe](https://github.com/TJ-Paul/OrganizeMe-JavaFX-v2-L1T2)** | CSE 108 | Client-server task manager |
+| 🐍 **[Snake Game](https://github.com/TJ-Paul/SnakeGame-iGraphics-L1T1)** | CSE 102 | Arcade game in C |
 
-<sub>Also: [Arunika](https://arunika-alpha.vercel.app/) ([repo](https://github.com/TJ-Paul/Arunika)) · [BUETian Tuition Media](https://tj-paul.github.io/BUETian-tuition-media/) · SpaceManager · [Möbius visualizer](https://tj-paul.github.io/Mobius-Transformation-visualization/) · parallax experiments: [wedding invitation](https://tj-paul.github.io/wedding-invitation-parallax/) ([repo](https://github.com/TJ-Paul/wedding-invitation-parallax)), [effect study](https://tj-paul.github.io/Parallax-Effect/) ([repo](https://github.com/TJ-Paul/Parallax-Effect)), [video render](https://tj-paul.github.io/parallax-effect-video-rendered/) ([repo](https://github.com/TJ-Paul/parallax-effect-video-rendered)) · [calculator](https://tj-paul.github.io/calculator/) · [flip clock](https://tj-paul.github.io/flip-clock/)</sub>
+<sub>Also: [Tessellate](https://github.com/TJ-Paul/Tessellate-JavaFX) · [Arunika](https://arunika-alpha.vercel.app/) ([repo](https://github.com/TJ-Paul/Arunika)) · [BUETian Tuition Media](https://tj-paul.github.io/BUETian-tuition-media/) · SpaceManager · [Möbius visualizer](https://tj-paul.github.io/Mobius-Transformation-visualization/) · parallax experiments: [wedding invitation](https://tj-paul.github.io/wedding-invitation-parallax/) ([repo](https://github.com/TJ-Paul/wedding-invitation-parallax)), [effect study](https://tj-paul.github.io/Parallax-Effect/) ([repo](https://github.com/TJ-Paul/Parallax-Effect)), [video render](https://tj-paul.github.io/parallax-effect-video-rendered/) ([repo](https://github.com/TJ-Paul/parallax-effect-video-rendered)) · [calculator](https://tj-paul.github.io/calculator/) · [flip clock](https://tj-paul.github.io/flip-clock/)</sub>
 
 <h2>📒 Course notes</h2>
 
