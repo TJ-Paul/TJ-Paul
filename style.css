@@ -323,3 +323,21 @@ main,.site-header,.site-footer{position:relative;z-index:1}
 @media (max-width:640px){.beyond{grid-template-columns:1fr}.beyond .b-wide{grid-column:auto}}
 .beyond>li:last-child{grid-column:span 2}
 @media (max-width:960px){.beyond>li:last-child{grid-column:auto}.beyond .b-wide{grid-column:1/-1}}
+
+/* contact card follows the light theme */
+html:not([data-theme="dark"]) .contact{color:var(--ink);background:var(--surface);border:1px solid var(--line);box-shadow:0 2px 4px rgba(15,27,45,.06),0 16px 40px -12px rgba(15,27,45,.22),0 40px 80px -40px rgba(15,27,45,.35)}
+html:not([data-theme="dark"]) .contact::before{background-image:radial-gradient(circle,rgba(15,27,45,.08) 1px,transparent 1.4px)}
+html:not([data-theme="dark"]) .contact-glow{background:radial-gradient(circle,rgba(15,110,115,.16),transparent 70%)}
+html:not([data-theme="dark"]) .contact h2{color:var(--ink)}
+html:not([data-theme="dark"]) .status{background:var(--bg);border-color:var(--line)}
+html:not([data-theme="dark"]) .mail-btn{background:var(--accent);color:#fff}
+html:not([data-theme="dark"]) .mail-btn:hover{box-shadow:0 12px 30px -8px rgba(15,110,115,.5)}
+html:not([data-theme="dark"]) .copy-btn{color:var(--ink);background:var(--bg);border-color:var(--line)}
+html:not([data-theme="dark"]) .copy-btn:hover{border-color:var(--accent)}
+html:not([data-theme="dark"]) .copy-hint{background:var(--accent-soft);color:var(--accent)}
+html:not([data-theme="dark"]) .clock{color:var(--soft)}
+html:not([data-theme="dark"]) .clock time{color:var(--ink)}
+html:not([data-theme="dark"]) .socials a{color:var(--ink);background:var(--bg);border-color:var(--line)}
+html:not([data-theme="dark"]) .socials small{color:var(--soft)}
+html:not([data-theme="dark"]) .socials a:hover{background:var(--accent-soft);border-color:var(--accent)}
+html:not([data-theme="dark"]) .socials a:hover svg{color:var(--accent)}

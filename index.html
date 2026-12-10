@@ -9,7 +9,7 @@
       try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
     })();
   </script>
-  <meta name="description" content="Turjjo Paul, Computer Science and Engineering undergraduate at BUET. Full-stack, Android, audio signal processing and database projects." />
+  <meta name="description" content="Turjjo Paul, Computer Science and Engineering undergraduate at BUET. Web and Android projects." />
   <link rel="canonical" href="https://tj-paul.github.io/TJ-Paul/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tj-paul.github.io/TJ-Paul/" />
@@ -36,9 +36,9 @@
     <a href="#main" class="brand">Turjjo Paul</a>
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#projects">Projects</a>
+      <a href="#notes">Notes</a>
       <a href="#education">Education</a>
       <a href="#activities">Activities</a>
-      <a href="#beyond">Beyond code</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -62,7 +62,7 @@
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:tjpaul770@gmail.com">tjpaul770@gmail.com</a></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Dhaka, Bangladesh</span></li>
       </ul>
-      <p class="bio">I build software for real use: a meal-management system my residence hall runs on, Android apps, audio signal processing tools and database-backed web applications. I care about correctness under load, clean data models and interfaces people don't have to think about.</p>
+      <p class="bio">I build web and Android apps. Most recently, a meal-management system for my residence hall.</p>
       <ul class="hero-actions">
         <li><a class="btn primary" href="mailto:tjpaul770@gmail.com">Email me</a></li>
         <li><a class="btn resume" href="resume/Turjjo_Paul_Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Résumé</a></li>
@@ -75,27 +75,9 @@
     </figure>
   </section>
 
-  <section class="focus wrap" aria-labelledby="focus-h">
-    <h2 id="focus-h" class="sr">What I work on</h2>
-    <ul class="tiles">
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><h3>Full-stack web</h3><p>Next.js, React and Node backed by PostgreSQL, built to survive real traffic.</p></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><h3>Android</h3><p>Native Kotlin and Jetpack Compose apps, including on-device ML.</p></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h3l2-6 3 12 3-9 2 5 2-2h5"/></svg><h3>Audio signal processing</h3><p>FFT, spectrograms, filtering and source separation.</p></li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><h3>Database design</h3><p>Rules in the schema: constraints, triggers, locking and idempotency.</p></li>
-    </ul>
-  </section>
-
   <section id="projects" class="section wrap">
     <div class="section-head">
       <h2 class="sh"><span class="sh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>Projects</h2>
-      <p>Products I run, coursework I took further, and things I built to learn.</p>
-    </div>
-
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button type="button" class="chip" aria-pressed="true" data-f="all">All</button>
-      <button type="button" class="chip" aria-pressed="false" data-f="product">Products</button>
-      <button type="button" class="chip" aria-pressed="false" data-f="course">Coursework</button>
-      <button type="button" class="chip" aria-pressed="false" data-f="personal">Personal</button>
     </div>
 
     <ul class="projects">
@@ -103,25 +85,25 @@
         <div class="body">
           <p class="meta">Web app · In production</p>
           <h3>Aula Dining</h3>
-          <p>Meal scheduling, batched seat booking and coupon attendance for Ahsanullah Hall North, BUET. Business rules live in PostgreSQL across 59 migrations, with row locks and idempotency keys so bookings never oversell. Covered by 18 integration test files and a load test.</p>
+          <p>Meal scheduling, seat booking and attendance for Ahsanullah Hall North, BUET. Booking rules are enforced in PostgreSQL.</p>
           <p class="tags">Next.js · TypeScript · Supabase · PostgreSQL</p>
           <p class="links"><a href="https://aula-dining.vercel.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Live app</a><a href="https://tj-paul.github.io/Aula-north-dining-management/login/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Demo</a><a href="https://youtu.be/mUQwqQ7NuBc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></svg>Load test video</a></p>
         </div>
       </li>
       <li class="project" data-k="course">
         <div class="body">
-          <p class="meta">CSE 220 · Signals and Systems</p>
+          <p class="meta">CSE 220 · Signals and Systems · Web + Android</p>
           <h3>Audio Craft</h3>
-          <p>An audio analysis toolkit: FFT spectra, spectrograms, Butterworth filtering and noise reduction, plus vocal separation (Demucs) and lyric transcription (Whisper). Its Android version, Signal Lab, runs the models on-device, offline.</p>
+          <p>Audio analysis: spectra, filtering, vocal separation and transcription. Also available as an Android app that runs offline.</p>
           <p class="tags">Python · Kotlin · Jetpack Compose · ONNX Runtime</p>
-          <p class="links"><a href="https://github.com/TJ-Paul/CSE220-Signal-Project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>Web toolkit</a><a href="https://github.com/TJ-Paul/Signal_Lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>Android app</a></p>
+          <p class="links"><a href="https://github.com/TJ-Paul/Signal_Lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>Source</a></p>
         </div>
       </li>
       <li class="project" data-k="product">
         <div class="body">
           <p class="meta">Android app</p>
           <h3>Split the Bill</h3>
-          <p>Splits group outings fairly: VAT and service charges are spread proportionally across food items, while flat costs like transport and tickets stay separate. Supports itemised orders across several stops.</p>
+          <p>Splits group outing costs, handling VAT and service charges separately from flat costs.</p>
           <p class="tags">Kotlin · Jetpack Compose</p>
           <p class="links"><span class="muted">Repository coming soon</span></p>
         </div>
@@ -130,7 +112,7 @@
         <div class="body">
           <p class="meta">CSE 108 · Object Oriented Programming</p>
           <h3>OrganizeMe</h3>
-          <p>A multi-threaded client-server desktop app for task management and team collaboration, with real-time messaging and a built-in Pomodoro timer.</p>
+          <p>Client-server task manager with messaging.</p>
           <p class="tags">Java · JavaFX · Sockets · Threads</p>
           <p class="links"><a href="https://github.com/TJ-Paul/OrganizeMe-JavaFX-v2-L1T2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>Source</a></p>
         </div>
@@ -139,42 +121,55 @@
         <div class="body">
           <p class="meta">CSE 216 · Database</p>
           <h3>IMDb Clone</h3>
-          <p>A full-stack movie database on the PERN stack, built on a normalised relational schema with complex queries.</p>
+          <p>Movie database web app.</p>
           <p class="tags">PostgreSQL · Express · React · Node.js</p>
           <p class="links"><span class="muted">Repository coming soon</span></p>
         </div>
       </li>
       <li class="project" data-k="course">
         <div class="body">
-          <p class="meta">CSE 102 · Structured Programming</p>
-          <h3>Snake Game</h3>
-          <p>The classic arcade game written from scratch in C with the iGraphics library, including menus, settings and gameplay.</p>
-          <p class="tags">C · iGraphics · OpenGL</p>
-          <p class="links"><a href="https://github.com/TJ-Paul/SnakeGame-iGraphics-L1T1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>Source</a></p>
+          <p class="meta">CSE 214 · Software Engineering</p>
+          <h3>LoadLab</h3>
+          <p>Load-testing and performance benchmarking workflow.</p>
+          <p class="tags">Apache JMeter</p>
+          <p class="links"><span class="muted">Coursework</span></p>
         </div>
       </li>
-      <li class="project" data-k="personal">
+      <li class="project" data-k="course">
         <div class="body">
-          <p class="meta">Personal · Web</p>
-          <h3>Wedding Invitation</h3>
-          <p>An animated wedding invitation website. Scrolling drives layered parallax scenes, so the invitation unfolds as guests read it.</p>
-          <p class="tags">HTML · CSS · JavaScript · Scroll animation</p>
-          <p class="links"><a href="https://tj-paul.github.io/wedding-invitation-parallax/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Live page</a></p>
+          <p class="meta">CSE 102 · Structured Programming</p>
+          <h3>Snake Game</h3>
+          <p>The classic arcade game, written in C.</p>
+          <p class="tags">C · iGraphics</p>
+          <p class="links"><a href="https://github.com/TJ-Paul/SnakeGame-iGraphics-L1T1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>Source</a></p>
         </div>
       </li>
     </ul>
 
     <div class="smaller">
-      <h3>Notes and smaller things</h3>
+      <h3>Smaller things</h3>
       <ul>
-        <li><a href="https://tj-paul.github.io/CSE213-SWE-TF/">Software Engineering notes</a><span>CSE 213 term-final study site · <a class="sub" href="https://github.com/TJ-Paul/CSE213-SWE-TF">repo</a></span></li>
-        <li><a href="https://tj-paul.github.io/MATH243-TF/">Probability &amp; Statistics notes</a><span>MATH 243 term-final study site · <a class="sub" href="https://github.com/TJ-Paul/MATH243-TF">repo</a></span></li>
-        <li><a href="https://tj-paul.github.io/Mobius-Transformation-visualization/">Möbius transformation visualizer</a><span>Interactive complex-plane mapping</span></li>
-        <li><a href="https://github.com/TJ-Paul/Parallax-Effect">Parallax effect</a><span>Scroll-depth study</span></li>
-        <li><a href="https://tj-paul.github.io/calculator/">Calculator</a><span>Embeddable widget</span></li>
-        <li><a href="https://github.com/TJ-Paul/Tessellate-JavaFX">Tessellate</a><span>JavaFX dot-and-triangle game</span></li>
-        <li><span class="plain">LoadLab</span><span>JMeter load-testing workflow, CSE 214</span></li>
-        <li><span class="plain">SpaceManager</span><span>A small JavaFX tool that packs 2D shapes into a space</span></li>
+        <li><a href="https://arunika-alpha.vercel.app/">Arunika</a><span>Healthcare services prototype · <a class="sub" href="https://github.com/TJ-Paul/Arunika">repo</a></span></li>
+        <li><a href="https://tj-paul.github.io/BUETian-tuition-media/">BUETian Tuition Media</a><span>Tuition listing site · <a class="sub" href="https://github.com/TJ-Paul/BUETian-tuition-media">repo</a></span></li>
+        <li><a href="https://github.com/TJ-Paul/Tessellate-JavaFX">Tessellate</a><span>JavaFX game</span></li>
+        <li><span class="plain">SpaceManager</span><span>JavaFX shape-packing tool</span></li>
+        <li><a href="https://tj-paul.github.io/Mobius-Transformation-visualization/">Möbius visualizer</a><span>Complex-plane mapping</span></li>
+        <li><a href="https://tj-paul.github.io/wedding-invitation-parallax/">Parallax experiments</a><span>Wedding invitation, effect study and video render · <a class="sub" href="https://github.com/TJ-Paul/Parallax-Effect">repo</a> · <a class="sub" href="https://github.com/TJ-Paul/parallax-effect-video-rendered">video</a></span></li>
+        <li><a href="https://tj-paul.github.io/calculator/">Calculator</a><span>Web widget</span></li>
+        <li><a href="https://github.com/TJ-Paul/flip-clock">Flip clock</a><span>Web widget</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="notes" class="section wrap">
+    <div class="section-head">
+      <h2 class="sh"><span class="sh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5M8 13h8M8 17h6"/></svg></span>Notes</h2>
+      <p>Study notes I publish for BUET courses.</p>
+    </div>
+    <div class="smaller">
+      <ul>
+        <li><a href="https://tj-paul.github.io/CSE213-SWE-TF/">Software Engineering notes</a><span>CSE 213 study notes · <a class="sub" href="https://github.com/TJ-Paul/CSE213-SWE-TF">repo</a></span></li>
+        <li><a href="https://tj-paul.github.io/MATH243-TF/">Probability &amp; Statistics notes</a><span>MATH 243 study notes · <a class="sub" href="https://github.com/TJ-Paul/MATH243-TF">repo</a></span></li>
       </ul>
     </div>
   </section>
@@ -182,7 +177,7 @@
   <section id="education" class="section wrap">
     <div class="section-head">
       <h2 class="sh"><span class="sh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span>Education</h2>
-      <p>B.Sc. in Computer Science and Engineering, Bangladesh University of Engineering and Technology. Here's the road so far.</p>
+      <p>B.Sc. in Computer Science and Engineering, BUET.</p>
     </div>
     <ol class="journey" id="journey">
       <li class="stop next">
@@ -199,7 +194,7 @@
           <p class="when">Level 2, Term 2 <span class="badge">You are here</span></p>
           <h3>Systems, signals and software</h3>
           <ul class="courses"><li>CSE 209/210 Computer Architecture</li><li>CSE 211 Theory of Computation</li><li>CSE 213/214 Software Engineering</li><li>CSE 219/220 Signals and Systems</li><li>MATH 243 Probability and Statistics</li></ul>
-          <p class="built">Built <b>Audio Craft</b> and <b>LoadLab</b>, and published notes for <a href="https://tj-paul.github.io/CSE213-SWE-TF/">SWE</a> and <a href="https://tj-paul.github.io/MATH243-TF/">MATH 243</a></p>
+          <p class="built">Built <b>Audio Craft</b> and <b>LoadLab</b>, published notes for <a href="https://tj-paul.github.io/CSE213-SWE-TF/">SWE</a> and <a href="https://tj-paul.github.io/MATH243-TF/">MATH 243</a></p>
         </div>
       </li>
       <li class="stop">
@@ -217,7 +212,7 @@
           <p class="when">Level 1, Term 2</p>
           <h3>Objects and structures</h3>
           <ul class="courses"><li>CSE 105/106 Data Structures and Algorithms I</li><li>CSE 107/108 Object Oriented Programming</li><li>MATH 143 Linear Algebra</li></ul>
-          <p class="built">Built <b>OrganizeMe</b>, then <b>Tessellate</b> on the side</p>
+          <p class="built">Built <b>OrganizeMe</b>, then <b>Tessellate</b></p>
         </div>
       </li>
       <li class="stop">
@@ -248,47 +243,16 @@
       <li>
         <h3>IEEE Computer Society, BUET Student Branch Chapter</h3>
         <p class="role">Executive member</p>
-        <p>Help organise the chapter's technical events and activities for computing students at BUET.</p>
+        
       </li>
       <li>
         <h3>BUET Cyber Security Club</h3>
         <p class="role">Member</p>
-        <p>Solve capture-the-flag problems and study security topics with the club.</p>
+        
       </li>
       <li>
-        <h3>Video production</h3>
-        <p class="role">Editor</p>
-        <p>Edit and colour-grade video in DaVinci Resolve, including project demos such as the Aula Dining load test. <a href="https://www.youtube.com/@turjjopaul1190">YouTube</a></p>
-      </li>
-    </ul>
-  </section>
-
-  <section id="beyond" class="section wrap">
-    <div class="section-head">
-      <h2 class="sh"><span class="sh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>Beyond code</h2>
-      <p>Things I enjoy outside of programming.</p>
-    </div>
-    <ul class="beyond">
-      <li class="b-wide">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg>
-        <h3>Visual storytelling</h3>
-        <ul class="pills"><li>Photography</li><li>Photo editing</li><li>Videography</li><li>Cinematography</li><li>Video editing</li><li>Motion graphics</li><li>Animation</li><li>Thumbnail design</li><li>Poster design</li></ul>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 3.8 5.3l-1 3a2.5 2.5 0 0 1-4.3.7L14 16h-4l-2.5 2a2.5 2.5 0 0 1-4.3-.7l-1-3A4 4 0 0 1 6 9z"/><path d="M8 11v3M6.5 12.5h3M16 12h.01M18 13.5h.01"/></svg>
-        <h3>Competitive gaming</h3>
-        <p>Competitive FPS player and team player.</p>
-        <ul class="pills"><li>Valorant</li><li>Apex Legends</li><li>CS:GO / CS2</li></ul>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.8.6V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-2.8-.6l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-.6-2.8H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 .6-2.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.8-.6V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 2.8.6l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 .6 2.8H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5.6z"/></svg>
-        <h3>Admin work</h3>
-        <ul class="pills"><li>Administration</li><li>Moderation</li><li>Maintenance</li><li>Policy making</li></ul>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>
-        <h3>Movies</h3>
-        <p>Movie enthusiast.</p>
+        <h3>Photo &amp; video</h3>
+        <p>Photography and video editing. <a href="https://www.youtube.com/@turjjopaul1190">YouTube</a> · <a href="https://instagram.com/turjjo_paul">Instagram</a></p>
       </li>
     </ul>
   </section>
@@ -298,12 +262,10 @@
       <h2 class="sh"><span class="sh-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>Skills</h2>
     </div>
     <dl class="skills">
-      <div><dt>Languages</dt><dd>C, C++, Java, Kotlin, Python, JavaScript, TypeScript, SQL, MIPS assembly</dd></div>
+      <div><dt>Languages</dt><dd>C, C++, Java, Kotlin, Python, TypeScript, SQL</dd></div>
       <div><dt>Web &amp; mobile</dt><dd>Next.js, React, Node.js, Express, Jetpack Compose, JavaFX</dd></div>
-      <div><dt>Databases</dt><dd>PostgreSQL, Supabase, Neon, MySQL, Oracle SQL</dd></div>
-      <div><dt>Data &amp; signals</dt><dd>NumPy, Pandas, Matplotlib, Jupyter, FFT/STFT, digital filters</dd></div>
-      <div><dt>Tools</dt><dd>Git, Vercel, Apache JMeter, Vitest, Logisim Evolution, LaTeX/TikZ, Android Studio, IntelliJ, DaVinci Resolve</dd></div>
-      <div><dt>Interests</dt><dd>Database-centric design, concurrency control, state machines, signal processing, computer architecture</dd></div>
+      <div><dt>Databases</dt><dd>PostgreSQL, MySQL</dd></div>
+            <div><dt>Tools</dt><dd>Git, Supabase, Vercel, Android Studio</dd></div>
     </dl>
   </section>
 
@@ -312,8 +274,8 @@
       <div class="contact-glow" aria-hidden="true"></div>
       <div class="contact-main">
         <p class="status"><span class="pulse" aria-hidden="true"></span>Open to internships, research work and collaborations</p>
-        <h2>Have something in mind?<br />Let's build it together.</h2>
-        <p class="contact-sub">Whether it's a project, a research idea or a question about my work, I'd love to hear from you.</p>
+        <h2>Get in touch</h2>
+        
         <div class="mail-row">
           <a class="mail-btn" href="mailto:tjpaul770@gmail.com">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
