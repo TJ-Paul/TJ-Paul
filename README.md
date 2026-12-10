@@ -42,7 +42,7 @@ Splits group outing costs, handling VAT and service charges separately from flat
 `Kotlin` `Jetpack Compose`
 
 <!-- ═══════════════════════ ACADEMIC ═══════════════════════ -->
-<h2>🎓 Other Projects</h2>
+<h2>🎓 Coursework</h2>
 
 | Project | Course | What it is |
 |:--|:--|:--|
