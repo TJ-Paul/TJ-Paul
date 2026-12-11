@@ -29,7 +29,7 @@ class TurjjoPaul:
 <!-- ═══════════════════════ FEATURED ═══════════════════════ -->
 <h2>🚀 Projects</h2>
 
-### 🍽️ Aula Dining &nbsp; <a href="https://aula-dining.vercel.app"><img src="https://img.shields.io/badge/Live_App-aula--dining.vercel.app-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Live app"/></a> <a href="https://tj-paul.github.io/Aula-north-dining-management/login/"><img src="https://img.shields.io/badge/Live_Demo-try_it-a78bfa?style=flat-square&logo=githubpages&logoColor=white" alt="Live demo"/></a>
+### 🍽️ Aula Dining &nbsp; <a href="https://tj-paul.github.io/Aula-north-dining-management/login/"><img src="https://img.shields.io/badge/Live_Demo-try_it-a78bfa?style=flat-square&logo=githubpages&logoColor=white" alt="Live demo"/></a>
 
 Meal scheduling, seat booking and attendance for Ahsanullah Hall North, BUET. [Load test video](https://youtu.be/mUQwqQ7NuBc)
 
